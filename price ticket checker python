@@ -1,0 +1,49 @@
+# 🎓 WAEC Grade Calculator 🎓
+# Simple but impressive version by [Your Name]
+
+from time import sleep
+
+print("\n🌟 Welcome to the WAEC Grading System 🌟\n")
+sleep(1)  # wait a second for effect
+
+score = int(input("👉 Enter your exam score (0 - 100): "))
+
+# Using if, elif, else to determine grade
+if 75 <= score <= 100:
+    grade = "A1 🎯"
+elif 70 <= score < 75:
+    grade = "B2 💪"
+elif 65 <= score < 70:
+    grade = "B3 👍"
+elif 60 <= score < 65:
+    grade = "C4 👏"
+elif 55 <= score < 60:
+    grade = "C5 😊"
+elif 50 <= score < 55:
+    grade = "C6 🙂"
+elif 45 <= score < 50:
+    grade = "D7 😐"
+elif 40 <= score < 45:
+    grade = "E8 😬"
+elif 0 <= score < 40:
+    grade = "F9 💔"
+else:
+    grade = "Invalid ❌"
+
+sleep(1)
+print(f"\nYour WAEC grade is: {grade}")
+
+# Bonus surprise
+if grade.startswith("A") or grade.startswith("B"):
+    print("🏆 Excellent performance! Keep it up!\n")
+elif grade.startswith("C"):
+    print("✅ Fair result, but you can still improve!\n")
+elif grade.startswith("D") or grade.startswith("E"):
+    print("⚠️ You passed, but work harder next time!\n")
+elif grade.startswith("F"):
+    print("❌ You failed. Don't give up — study and try again!\n")
+else:
+    print("Please enter a valid score between 0 and 100.\n")
+
+sleep(1)
+print("Thanks for using the WAEC Grading System 💚")
